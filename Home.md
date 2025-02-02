@@ -15,3 +15,4 @@ Our project is designed to assist MTTs and students by converting handwritten wh
 Incorporating cutting-edge AI technology into the classroom, our project not only enhances the teaching capabilities of MTTs but also empowers students to grasp complex topics more effectively. By providing detailed architectural insights, ready-to-use templates, and direct resource creation in Azure, this tool bridges the gap between theory and practice. It is an indispensable asset for any technical training program, ensuring that both trainers and students stay ahead in the ever-evolving world of technology.
 
 
+![Uploading Designer (8).jpeg…]()
