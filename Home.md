@@ -21,7 +21,7 @@ Additionally,
 Incorporating cutting-edge AI technology into the classroom, our project not only enhances the teaching capabilities of MTTs but also empowers students to grasp complex topics more effectively. By providing detailed architectural insights, ready-to-use templates, and direct resource creation in Azure, this tool bridges the gap between theory and practice. It is an indispensable asset for any technical training program, ensuring that both trainers and students stay ahead in the ever-evolving world of technology.
 
 ![Designer (8)](https://github.com/user-attachments/assets/a9ab862b-914e-498a-941e-5138a23b9b25)
-<img src="https://github.com/user-attachments/assets/a9ab862b-914e-498a-941e-5138a23b9b25" width="200" height="100">
+<img src="https://github.com/user-attachments/assets/a9ab862b-914e-498a-941e-5138a23b9b25" width="800" height="650">
 
 Well this tech. takes us to a whole new level in terms of using the tech. in human learning experience and a "Win-Win for us, let's immerse into this podcast and a discussion on the reaserch and the tool, how we do it, how AI assisted learning like this is real time and what are our possibilites!
 
