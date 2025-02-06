@@ -24,4 +24,6 @@ Incorporating cutting-edge AI technology into the classroom, our project not onl
 
 Well this tech. takes us to a whole new level in terms of using the tech. in human learning experience and a "Win-Win for us, let's immerse into this podcast and a discussion on the reaserch and the tool, how we do it, how AI assisted learning like this is real time and what are our possibilites!
 
+## Podcast
+
 <a href="https://1drv.ms/u/c/aacff2f4112fb7bf/IQTCkyLjC5feQ57Vm80rbOGFARC_gVWbMnNkmfUYB2YkVpk" target="_blank"><img src="https://github.com/user-attachments/assets/5ccc90cc-17a9-4bcf-94a2-3cd19844efc5" width="800" height="250"></a>
