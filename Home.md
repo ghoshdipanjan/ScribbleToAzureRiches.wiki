@@ -17,7 +17,7 @@ Additionally,
 
 * `Recent studies highlight the importance of experiential learning and problem-based learning in adult education [International Journal of Multidisciplinary Perspectives in Higher Education](https://ojed.org/jimphe) By transforming static diagrams into dynamic, interactive content, our tool fosters a deeper understanding and retention of technical knowledge. It also supports the development of critical thinking and problem-solving skills, which are essential for success in the tech industry.`
 
-## Immerse and experince
+## Immerse and experience
 Incorporating cutting-edge AI technology into the classroom, our project not only enhances the teaching capabilities of MTTs but also empowers students to grasp complex topics more effectively. By providing detailed architectural insights, ready-to-use templates, and direct resource creation in Azure, this tool bridges the gap between theory and practice. It is an indispensable asset for any technical training program, ensuring that both trainers and students stay ahead in the ever-evolving world of technology.
 
 ![Designer (8)](https://github.com/user-attachments/assets/a9ab862b-914e-498a-941e-5138a23b9b25)
