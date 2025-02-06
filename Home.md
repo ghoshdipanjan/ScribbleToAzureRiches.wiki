@@ -1,6 +1,6 @@
 ### Welcome to the ScribbleToAzureRiches wiki!
 ## Introduction
-In the rapidly evolving **landscape of technology education**, _Microsoft Technical Trainers (MTTs)_ and their students face the challenge of keeping up with complex architectures and technologies. Our innovative research project leverages the power of Generative AI (GPT-4o) to transform the way trainers and students interact with technical diagrams and concepts. By seamlessly integrating AI with traditional teaching methods, we aim to enhance the learning experience, making it more interactive, efficient, and impactful.
+`In the rapidly evolving **landscape of technology education**, _Microsoft Technical Trainers (MTTs)_ and their students face the challenge of keeping up with complex architectures and technologies. Our innovative research project leverages the power of Generative AI (GPT-4o) to transform the way trainers and students interact with technical diagrams and concepts. By seamlessly integrating AI with traditional teaching methods, we aim to enhance the learning experience, making it more interactive, efficient, and impactful.`
 
 ## What It's About
 Our project is **designed to assist MTTs and students by converting handwritten whiteboard diagrams(Hand written notes) into detailed, analyzable content**. When a trainer sketches an architecture involving components like virtual machines, web apps, and SQL databases, our application reads and interprets these diagrams. It:
@@ -20,7 +20,7 @@ Additionally,
 ## Immerse and experience
 Incorporating cutting-edge AI technology into the classroom, our project not only enhances the teaching capabilities of MTTs but also empowers students to grasp complex topics more effectively. By providing detailed architectural insights, ready-to-use templates, and direct resource creation in Azure, this tool bridges the gap between theory and practice. It is an indispensable asset for any technical training program, ensuring that both trainers and students stay ahead in the ever-evolving world of technology.
 
-<img style="width:500px;height:600px;border:1px solid #ddd;border-radius: 4px;padding: 5px;width:150px;border-radius: 30px 0px 30px 0px;" src="https://github.com/user-attachments/assets/a9ab862b-914e-498a-941e-5138a23b9b25" width="600" height="450">
+<img style="border:1px solid #ddd;border-radius:4px;padding:5px;width:150px;border-radius:30px 0px 30px 0px;" src="https://github.com/user-attachments/assets/a9ab862b-914e-498a-941e-5138a23b9b25" width="600" height="450">
 
 Well this tech. takes us to a whole new level in terms of using the tech. in human learning experience and a "Win-Win for us, let's immerse into this podcast and a discussion on the reaserch and the tool, how we do it, how AI assisted learning like this is real time and what are our possibilites!
 
