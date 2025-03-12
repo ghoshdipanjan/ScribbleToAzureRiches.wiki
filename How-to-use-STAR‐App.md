@@ -27,6 +27,7 @@ Feel free to use it as a teaching aid, demo maker, and AI demonstration app. Rea
 
 ## Get Started!
 
-![image](https://github.com/user-attachments/assets/74f0e7ed-a68d-45c2-8d4a-6828d1bbcc01)
+![image](https://github.com/user-attachments/assets/a4f5d96d-8fe2-4bbd-a8c3-60226d3e5358)
+
 
 
