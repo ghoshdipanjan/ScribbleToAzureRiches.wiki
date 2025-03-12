@@ -1,4 +1,6 @@
 ![image](https://github.com/user-attachments/assets/ac11a1a4-5aff-4ad4-b3ac-d3882f5b8265)
+![image](https://github.com/user-attachments/assets/da04eb1a-a7eb-46aa-a401-3b76f0b89fbd)
+
 
 # 🚀 Introducing ScribbleToAzureRiches (STAR) Application: Revolutionizing Demo Creation, Technical Training, and Learning with Generative AI! 🚀
 
@@ -25,5 +27,6 @@ Feel free to use it as a teaching aid, demo maker, and AI demonstration app. Rea
 
 ## Get Started!
 
-![image](https://github.com/user-attachments/assets/95d9e009-0bea-4d60-aa71-06354a39d924)
+![image](https://github.com/user-attachments/assets/74f0e7ed-a68d-45c2-8d4a-6828d1bbcc01)
+
 
