@@ -11,7 +11,7 @@ Additionally, <br>
 > :bulb: The application generates templates that can be used to create resources in Azure, streamlining the process for both trainers and students. <br><br>Ultimately, 
 **this tool can directly create the resources depicted in the diagrams within the trainer's Azure subscription**, _bridging the gap between conceptual understanding and practical implementation._
 
-## How This Tool Helps MTTs and Students
+## How This Tool Helps MCTs and Students
 * This tool is a game-changer for MTTs and students, aligning with modern andragogical research that emphasizes active, learner-centered approaches. According to Knowles' Adult Learning Theory, adults learn best when they are actively involved in the learning process and can relate new knowledge to their existing experiences [The Andragogy approach: knowles, Research.com](https://research.com/education/the-andragogy-approach) 
 * Our application supports this by providing an interactive platform where learners can visualize and engage with complex technical concepts in real-time.
 
