@@ -1,11 +1,11 @@
 ![image](https://github.com/user-attachments/assets/ac11a1a4-5aff-4ad4-b3ac-d3882f5b8265)
 ![image](https://github.com/user-attachments/assets/da04eb1a-a7eb-46aa-a401-3b76f0b89fbd)
-
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fghoshdipanjan%2FScribbleToAzureRiches&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=visits&edge_flat=false)](https://hits.seeyoufarm.com)
 
 # 🚀 Introducing ScribbleToAzureRiches (STAR) Application: Revolutionizing Demo Creation, Technical Training, and Learning with Generative AI! 🚀
 
 I'm thrilled to announce the launch of **ScribbleToAzureRiches (STAR)**, an innovative tool designed to transform how **#MCTs**, **#TechnicalTrainers**, and students interact with technical diagrams. This project leverages the power of Generative AI to convert handwritten whiteboard diagrams and architecture pictures/screenshots into detailed, analyzable content, providing in-depth architectural details, citations, and templates for Azure resources. And the best part? It even pushes the deployable architecture templates directly into the trainer's Azure subscription!
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fghoshdipanjan%2FScribbleToAzureRiches&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=visits&edge_flat=false)](https://hits.seeyoufarm.com)
+
 🌟 Here's what makes STAR a game-changer:
 - **Interactive Learning**: Aligns with modern andragogical research, enhancing the learning experience by making it more interactive and efficient.
 - **Experiential Learning**: Supports experiential and problem-based learning, fostering a deeper understanding and retention of technical knowledge.
