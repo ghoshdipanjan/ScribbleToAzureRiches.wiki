@@ -32,7 +32,7 @@ https://strdiptest.blob.core.windows.net/video/Star-App_Walkthrough.mp4
 <video width="320" height="240" controls>
   <source src="https://strdiptest.blob.core.windows.net/video/Star-App Walkthrough.mp4" type="video/mp4">
 </video>
-
+<video src="https://strdiptest.blob.core.windows.net/video/Star-App Walkthrough.mp4" width="320" height="240" controls></video>
 
 ![image](https://github.com/user-attachments/assets/a4f5d96d-8fe2-4bbd-a8c3-60226d3e5358)
 
