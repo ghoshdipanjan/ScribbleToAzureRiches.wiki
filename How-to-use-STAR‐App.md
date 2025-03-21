@@ -27,6 +27,13 @@ Feel free to use it as a teaching aid, demo maker, and AI demonstration app. Rea
 
 ## Get Started!
 
+<video width="320" height="240" controls>
+  <source src="https://1drv.ms/v/c/aacff2f4112fb7bf/EUhAHHNpD9NMlfGliW_P0jcBKk9VR68jhmoBwIxhDSdjjA?e=hAHcJ8" type="video/mp4">
+</video>
+
+https://1drv.ms/v/c/aacff2f4112fb7bf/EUhAHHNpD9NMlfGliW_P0jcBKk9VR68jhmoBwIxhDSdjjA?e=hAHcJ8
+
+
 ![image](https://github.com/user-attachments/assets/a4f5d96d-8fe2-4bbd-a8c3-60226d3e5358)
 
 
