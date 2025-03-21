@@ -27,7 +27,7 @@ Feel free to use it as a teaching aid, demo maker, and AI demonstration app. Rea
 
 ## Get Started!
 
-![video](https://1drv.ms/v/c/aacff2f4112fb7bf/EUhAHHNpD9NMlfGliW_P0jcBKk9VR68jhmoBwIxhDSdjjA?e=hAHcJ8)
+![video](https://strdiptest.blob.core.windows.net/video/Star-App Walkthrough.mp4)
 
 
 
