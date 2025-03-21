@@ -27,15 +27,7 @@ Feel free to use it as a teaching aid, demo maker, and AI demonstration app. Rea
 
 ## Get Started!
 
-
-
-<video width="320" height="240" controls>
-  <source src="https://strdiptest.blob.core.windows.net/video/Star-App Walkthrough.mp4" type="video/mp4">
-</video>
-<video src="https://strdiptest.blob.core.windows.net/video/Star-App Walkthrough.mp4" width="320" height="240" controls></video>
-![image]()
-
-[![IMAGE ALT TEXT HERE](https://github.com/user-attachments/assets/479a6427-54cf-4f67-a5f0-5c3c22f9f610)](https://strdiptest.blob.core.windows.net/video/Star-App_Walkthrough.mp4)
+[![STAR App walkthrough video](https://github.com/user-attachments/assets/479a6427-54cf-4f67-a5f0-5c3c22f9f610)](https://strdiptest.blob.core.windows.net/video/Star-App_Walkthrough.mp4)
 
 ![image](https://github.com/user-attachments/assets/a4f5d96d-8fe2-4bbd-a8c3-60226d3e5358)
 
